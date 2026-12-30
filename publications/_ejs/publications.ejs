@@ -1,35 +1,60 @@
+<style>
+#listing-pubs .list{max-width:1040px;margin:auto}
+#listing-pubs .publication-item{grid-template-columns:105px minmax(0,1fr);gap:1.5rem;padding:1.45rem 0;border-color:#dce3e6}
+#listing-pubs .pub-figure{grid-column:2;justify-self:start}
+#listing-pubs .publication-item p{margin:0}
+#listing-pubs .pub-meta p{line-height:1.55}
+#listing-pubs .pub-number{font-weight:600;color:#506573}
+#listing-pubs .pub-content{margin:0;padding:0;overflow-wrap:anywhere}
+#listing-pubs .pub-content h3{margin:0 0 .42rem;line-height:1.42}
+#listing-pubs .pub-venue{color:#495e68}
+#listing-pubs .pub-authors{color:#354d5b}
+#listing-pubs .listing-actions-group{max-width:1040px;margin:1rem auto}
+#listing-pubs .quarto-listing-filter{width:min(100%,430px);max-width:100%}
+#listing-pubs .search{font-size:16px}
+@media(max-width:700px){
+#listing-pubs .publication-item{grid-template-columns:minmax(0,1fr);gap:.6rem}
+#listing-pubs .pub-meta{display:flex;gap:1rem;align-items:baseline}
+#listing-pubs .pub-number{margin:0}
+#listing-pubs .pub-figure{grid-column:1}
+}
+</style>
+
+::::: {.list}
+
 <% for (const item of items) { %>
 
-::: {.publication-item}
+:::: {.publication-item data-index="<%= items.indexOf(item) %>"}
 
 ::: {.pub-meta}
 <% if (item.pub_number) { %>
-<span class="pub-number"><%= item.pub_number %></span>
+<span class="pub-number listing-pub_number"><%= item.pub_number %></span>
 <% } %>
 
 <% if (item.url_source) { %>
-[Journal URL](<%= item.url_source %>){.pub-link target="_blank"}
+[Read paper ↗](<%= item.url_source %>){.pub-link .listing-url_source target="_blank"}
 <% } %>
 :::
 
 ::: {.pub-content}
-### <% if (item.url_source) { %>[<%= item.title %>](<%= item.url_source %>){target="_blank"}<% } else { %><%= item.title %><% } %> {.pub-title}
+### <% if (item.url_source) { %>[<%= item.title %>](<%= item.url_source %>){target="_blank"}<% } else { %><%= item.title %><% } %> {.pub-title .listing-title}
 
 <% if (item.author) { %>
-<span class="pub-authors"><%= String(item.author).split(/,\s*/).map(a => /Ariyanto/.test(a) ? '**' + a + '**' : a).join(', ') %></span>
+<span class="pub-authors listing-author"><%= String(item.author).split(/,\s*/).map(a => /Ariyanto/.test(a) ? '**' + a + '**' : a).join(', ') %></span>
 <% } %>
 
 <% if (item.publication) { %>
-<span class="pub-venue"><%= item.publication %></span>
+<span class="pub-venue listing-publication"><%= item.publication %></span>
 <% } %>
 :::
 
-::: {.pub-figure}
 <% if (item.image) { %>
+::: {.pub-figure}
 ![](<%= item.image %>){.pub-thumb fig-alt="<%= item.title %>"}
-<% } %>
 :::
+<% } %>
 
-:::
+::::
 
 <% } %>
+:::::

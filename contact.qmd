@@ -3,19 +3,18 @@ title: "Get in Touch"
 format: html
 ---
 
-<div class="row">
-<div class="col-md-6">
-
 ### Academic Address
+
 ```{=html}
 <address>
   <strong>Ibnu Ariyanto</strong><br>
   Department of Clinical Microbiology<br>
   Faculty of Medicine, Universitas Indonesia<br>
   Pegangsaan Timur Street 16th<br>
-  Jakarta 10320, Indonesia<br>
-  
-<Email>
-  <strong> ibnu.agus71@ui.ac.id<br>
-  
----
+  Jakarta 10320, Indonesia
+</address>
+```
+
+### Email
+
+[ibnu.agus71@ui.ac.id](mailto:ibnu.agus71@ui.ac.id)

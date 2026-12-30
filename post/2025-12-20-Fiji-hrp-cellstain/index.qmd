@@ -1,6 +1,6 @@
 ---
 title: "Quantify HRP Staining from Cells with Fiji/ImageJ"
-description: "It is the step by step to quantify cell stained with HRP-DAB of Immunostaing"
+description: "It is the step by step to quantify cell stained with HRP-DAB of Immunostaining"
 author:
   - name: Ibnu Ariyanto
     url: https://ibnuariyanto.github.io/

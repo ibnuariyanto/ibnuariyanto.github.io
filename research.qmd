@@ -41,13 +41,13 @@ Currently working with Biomedical Science UI PhD student Isti Anindya to underst
 
 We have been investigating CMV IL10 and human IL10R SNPs with Curtin/UWA Researcher Shelley Waters. The research also part of the Master Research of Yudha Fariska (master Student of Biomedical Science) (ongoing)
 
-### Molecular Viability Assay of Mycobacterium lepra
+### Molecular Viability Assay of Mycobacterium leprae
 
-I am co-supervisor of Clara Imaniar (master Student of Biomedical Science). The main supervisor is Prof Yeva Rosana (Dept. Microbiology FMUI). Our main goal is to develop a molecular method to identify live M. lepra from clinical samples. (ongoing)
+I am co-supervisor of Clara Imaniar (master Student of Biomedical Science). The main supervisor is Prof Yeva Rosana (Dept. Microbiology FMUI). Our main goal is to develop a molecular method to identify live M. leprae from clinical samples. (ongoing)
 
 ### Non Tuberculosis Mycobacterium Genomic
 
-I am particiapting in the NTM Genomic project with Prof. Anis Karuniawati as PI from Dept. Clinical Microbiology FMUI in collaborating with Osaka University. I have work with nanopore sequencing and bioinformatic analysis. 
+I am participating in the NTM Genomic project with Prof. Anis Karuniawati as PI from Dept. Clinical Microbiology FMUI in collaborating with Osaka University. I have work with nanopore sequencing and bioinformatic analysis. 
 
 ### Clinical trial participation
 I am working with Integrated Laboratory Universitas Indonesia for immunology analysis of TB Vaccine candidates clinical Trial in Indonesia
@@ -73,19 +73,19 @@ Dovepress (Journal of Inflammation Research & Journal Infection and Drug Resista
 
 Journal of Infection in Developing Countries (JIDC)
 
-Acta Tropicana (Elsevier)
+Acta Tropica (Elsevier)
 
 AIDS Research and Therapy (Springer Nature)
 
 Critical Public Health (Taylor & Francis)
 
-Frontiers Microbiology (Frontiers)
+Frontiers in Microbiology (Frontiers)
 
 Human Immunology (Elsevier)
 
 Aids Care (Elsevier)
 
-Frontiers Immunology
+Frontiers in Immunology
 
 
 

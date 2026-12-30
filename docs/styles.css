@@ -172,3 +172,7 @@ body,#quarto-header .navbar,.ia,.nav-footer{letter-spacing:normal}
 .ia :is(.intro,.bio,.areas)>div{min-width:0}
 .ia .portrait img{height:auto}
 .ia [id]{scroll-margin-top:100px}
+/* Quarto outputs both logo variants even with one configured theme. */
+#quarto-header .navbar-brand-logo .navbar-logo + .navbar-logo{display:none!important}
+#quarto-header .navbar-brand-logo .navbar-logo:first-child{display:inline-block!important}
+@media(max-width:480px){#quarto-header .navbar-logo{max-width:38vw}}

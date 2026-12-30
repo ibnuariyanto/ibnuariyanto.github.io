@@ -5,7 +5,7 @@ author:
   - name: Ibnu Ariyanto
     url: https://ibnuariyanto.github.io/
     orcid: 0000-0003-0576-0562
-    affiliation: Department of Clinical Microbiology, Faculty of Medicine, Universitas Indonesia
+    affiliation: Department of Microbiology, Faculty of Medicine, Universitas Indonesia
 date: 06-16-2025
 categories: [Genomic, Bioinformatics, SARS-CoV-2] # self-defined categories
 citation: 

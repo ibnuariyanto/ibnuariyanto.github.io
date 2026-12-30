@@ -5,6 +5,7 @@ about:
   id: hero-heading
   template: trestles
   image: media/headshot.jpg
+  image-alt: "Portrait of Ibnu Ariyanto"
   image-shape: round
   image-width: 17em
   links:
@@ -16,17 +17,48 @@ about:
       href: https://github.com/ibnuariyanto
     - icon: orcid
       text: ORCID
-      href: https://orcid.org/my-orcid?orcid=0000-0003-0576-0562
+      href: https://orcid.org/0000-0003-0576-0562
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=X_K_5ewAAAAJ
     - icon: vial
       text: Sinta
       href: https://sinta.kemdikbud.go.id/authors/profile/6851566/?view=wos
     - icon: envelope
-      text: Email
-      href: mailto:ibnu.agus71@ui.ac.id | ibnu.agus01@ui.ac.id 
+      text: ibnu.agus71@ui.ac.id
+      href: mailto:ibnu.agus71@ui.ac.id
+    - icon: envelope
+      text: ibnu.agus01@ui.ac.id
+      href: mailto:ibnu.agus01@ui.ac.id
 ---
 
 ::: {#hero-heading}
-Ibnu Ariyanto is a lecturer and researcher in biomedical science and clinical microbiology at Universitas Indonesia. His work focuses on infectious immunology, particularly cellular immune responses to viral infections such as HIV and CMV. He is also involved in laboratory services, serology, molecular diagnostics, virology, and genomic research development at the Faculty of Medicine, Universitas Indonesia.
+Lecturer and researcher, Department of Microbiology, Faculty of Medicine, Universitas Indonesia
+
+I study how the immune system controls chronic viral infections, especially how T cells and NK cells respond to HIV and cytomegalovirus (CMV). My goal is to turn that understanding into better diagnostics and cell-based therapies for patients in Indonesia.
+
+### Research focus
+
+- **Cellular immunity in HIV and CMV:** how persistent CMV shapes immune ageing and outcomes in people living with HIV.
+- **Diagnostics:** serology, qPCR and genomic assays for infections such as TB, nontuberculous mycobacteria and leprosy.
+- **Cell therapy:** developing CAR-NK cells, among the first efforts of this kind in Indonesia.
+
+### Recent highlights
+
+- **2025** New paper in *Biomedicines*: [Cytomegalovirus-reactive IgG correlates with increased IL-6 and IL-1β levels, affecting eating behaviours and tactile sensitivity in children with autism](https://www.mdpi.com/2227-9059/13/2/338){target="_blank"}
+- **2025** New paper in *Viral Immunology*: [Levels of Cytomegalovirus-reactive antibody and γδ T cell phenotypes align with vascular changes in people living with HIV](https://www.liebertpub.com/doi/10.1089/vim.2024.0075){target="_blank"}
+- **2024** Awarded a [DIPI Small Research Grant](https://dipi.id/awarded-proposal-dipis-small-research-grant-2024/){target="_blank"} for the CAR-NK project, with the University of Otago
+- **2024 to 2027** Secretary, PERMI Jakarta
+
+### Work with me
+
+I supervise undergraduate, master's and doctoral students, and I welcome students and collaborators interested in infectious immunology, flow cytometry and diagnostic development. You can reach me through the [Contact](contact.qmd) page.
+
+<!-- TODO: add a CV link once a PDF is in media/, e.g. [CV (PDF)](media/cv.pdf) -->
+
+## About
+
+I am a lecturer and researcher in biomedical science and clinical microbiology at Universitas Indonesia. My work focuses on infectious immunology, particularly cellular immune responses to viral infections such as HIV and CMV. I am also involved in laboratory services, serology, molecular diagnostics, virology, and genomic research development at the Faculty of Medicine, Universitas Indonesia.
 
 
 ## Education
@@ -40,7 +72,7 @@ Bachelor’s Degree, Universitas Gadjah Mada
 ## Current Roles
 Lecturer and researcher, Master Program of Biomedical Science, Faculty of Medicine, Universitas Indonesia
 
-Member of the Department of Clinical Microbiology, FMUI
+Member of the Department of Microbiology, FMUI
 
 Person in Charge of Serology Division, Laboratory services contributor, UKK PPM LMK FKUI
 

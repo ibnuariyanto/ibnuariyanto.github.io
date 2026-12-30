@@ -16,6 +16,8 @@ Future applications of cellular therapy in infectious disease treatment
 
 
 ## Research Projects
+
+[Browse all publications →](publications/index.qmd)
 ## Ongoing
 
 ### CAR-NK Project
@@ -32,6 +34,11 @@ The collaborative research between Universitas Indonesia and Curtin University o
 - Natural killer cells
 - Gamma Delta T cells (ongoing)
 
+**Related publications**
+
+- [CMV antibodies, γδ T cells and vascular changes in people living with HIV](https://doi.org/10.1089/vim.2024.0075) · *Viral Immunol*, 2025
+- [Natural killer cells and CMV burden at the start of HIV treatment](https://doi.org/10.1186/s12981-022-00439-2) · *AIDS Res Ther*, 2022
+
 ### Cytomegalovirus
 
 The CMV research has been done in HIV patients starting antiretroviral therapy (ART), followed by 5 years in the JakCCANDO Study.
@@ -40,6 +47,11 @@ Currently working with Biomedical Science UI PhD student Isti Anindya to underst
 **Project website** [https://www.peduliasd.id/casdi/riset](https://www.peduliasd.id/casdi/riset)
 
 We have been investigating CMV IL10 and human IL10R single nucleotide polymorphisms (SNPs) with Curtin University and University of Western Australia (UWA) researcher Shelley Waters. The research is also part of the master's research of Yudha Fariska (master's student of Biomedical Science) (ongoing)
+
+**Related publications**
+
+- [CMV antibodies, inflammatory markers and sensory responses in children with autism](https://www.mdpi.com/2227-9059/13/2/338) · *Biomedicines*, 2025
+- [Viral IL-10 variants and immune responses to CMV](https://doi.org/10.3390/ijms23094644) · *Int J Mol Sci*, 2022
 
 ### Molecular Viability Assay of Mycobacterium leprae
 
@@ -61,6 +73,10 @@ I am participating in the COINCIDE Project. Working under the Prof. Anis Karunia
 ### Vaccine Development (2021 to 2023)
 
 I am working with a Master's student in biomedical science at the Faculty of Medicine (Raisha Muhayya), Universitas Indonesia. Her work is to develop recombinant SARS-CoV-2 vaccine construction. The vaccine design used a bioinformatic approach to predict the optimal epitope for T-cell response.
+
+**Related publications**
+
+- [A multi-epitope SARS-CoV-2 vaccine candidate](https://doi.org/10.21776/ub.pji.2024.009.02.1) · *Pharm J Indones*, 2024
 
 ### Infectious Diseases Molecular Diagnostics Development (2021 to 2022)
 

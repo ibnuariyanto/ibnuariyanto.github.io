@@ -6,7 +6,7 @@ author:
   - name: Ibnu Ariyanto
     url: https://ibnuariyanto.github.io/
     orcid: 0000-0003-0576-0562
-    affiliation: Department of Clinical Microbiology, Faculty of Medicine, Universitas Indonesia
+    affiliation: Department of Microbiology, Faculty of Medicine, Universitas Indonesia
 date: 06-23-2025
 categories: [Open source, Ollama, AI] # self-defined categories
 citation: 

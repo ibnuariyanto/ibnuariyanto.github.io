@@ -21,7 +21,7 @@ Future applications of cellular therapy in infectious disease treatment
 ### CAR-NK Project
 
 Initial development of artificial antigen-presenting cells (aAPC) for Natural killer cell expansion, the acceleration of the first CAR-NK cells in Indonesia
-The project is a collaboration study with Prof. Alex Mc Lellan from the Department of Microbiology and Immunology at Otago University, New Zealand. I have gotten a small grant from DIPI to start the project in the Department of Clinical Microbiology, Faculty of Medicine, Universitas Indonesia. My supervisor from UI is dr. Rina la Distia Nora, Sp.M(K)., PhD & Fithriyah, PhD.
+The project is a collaboration study with Prof. Alex Mc Lellan from the Department of Microbiology and Immunology at Otago University, New Zealand. I have gotten a small grant from DIPI to start the project in the Department of Microbiology, Faculty of Medicine, Universitas Indonesia. My supervisor from UI is dr. Rina la Distia Nora, Sp.M(K)., PhD & Fithriyah, PhD.
 **Grant Website:** [https://dipi.id/awarded-proposal-dipis-small-research-grant-2024/](https://dipi.id/awarded-proposal-dipis-small-research-grant-2024/). (ongoing)
 
 ### Immunology of HIV Patients
@@ -47,7 +47,7 @@ I am co-supervisor of Clara Imaniar (master Student of Biomedical Science). The 
 
 ### Non Tuberculosis Mycobacterium Genomic
 
-I am participating in the NTM Genomic project with Prof. Anis Karuniawati as PI from Dept. Clinical Microbiology FMUI in collaborating with Osaka University. I have work with nanopore sequencing and bioinformatic analysis. 
+I am participating in the NTM Genomic project with Prof. Anis Karuniawati as PI from Dept. Microbiology FMUI in collaborating with Osaka University. I have work with nanopore sequencing and bioinformatic analysis. 
 
 ### Clinical trial participation
 I am working with Integrated Laboratory Universitas Indonesia for immunology analysis of TB Vaccine candidates clinical Trial in Indonesia

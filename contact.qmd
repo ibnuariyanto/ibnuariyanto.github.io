@@ -8,7 +8,7 @@ format: html
 ```{=html}
 <address>
   <strong>Ibnu Ariyanto</strong><br>
-  Department of Clinical Microbiology<br>
+  Department of Microbiology<br>
   Faculty of Medicine, Universitas Indonesia<br>
   Pegangsaan Timur Street 16th<br>
   Jakarta 10320, Indonesia

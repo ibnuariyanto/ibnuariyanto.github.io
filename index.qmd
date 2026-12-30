@@ -33,7 +33,7 @@ about:
 ---
 
 ::: {#hero-heading}
-Lecturer and researcher, Department of Clinical Microbiology, Faculty of Medicine, Universitas Indonesia
+Lecturer and researcher, Department of Microbiology, Faculty of Medicine, Universitas Indonesia
 
 I study how the immune system controls chronic viral infections, especially how T cells and NK cells respond to HIV and cytomegalovirus (CMV). My goal is to turn that understanding into better diagnostics and cell-based therapies for patients in Indonesia.
 
@@ -52,14 +52,13 @@ I study how the immune system controls chronic viral infections, especially how 
 
 ### Work with me
 
-I welcome students and collaborators interested in infectious immunology, flow cytometry and diagnostic development. You can reach me through the [Contact](contact.qmd) page.
-<!-- TODO: say which degree levels you take students at (e.g. Master's, PhD). -->
+I supervise undergraduate, master's and doctoral students, and I welcome students and collaborators interested in infectious immunology, flow cytometry and diagnostic development. You can reach me through the [Contact](contact.qmd) page.
 
 <!-- TODO: add a CV link once a PDF is in media/, e.g. [CV (PDF)](media/cv.pdf) -->
 
 ## About
 
-Ibnu Ariyanto is a lecturer and researcher in biomedical science and clinical microbiology at Universitas Indonesia. His work focuses on infectious immunology, particularly cellular immune responses to viral infections such as HIV and CMV. He is also involved in laboratory services, serology, molecular diagnostics, virology, and genomic research development at the Faculty of Medicine, Universitas Indonesia.
+I am a lecturer and researcher in biomedical science and clinical microbiology at Universitas Indonesia. My work focuses on infectious immunology, particularly cellular immune responses to viral infections such as HIV and CMV. I am also involved in laboratory services, serology, molecular diagnostics, virology, and genomic research development at the Faculty of Medicine, Universitas Indonesia.
 
 
 ## Education
@@ -73,7 +72,7 @@ Bachelor’s Degree, Universitas Gadjah Mada
 ## Current Roles
 Lecturer and researcher, Master Program of Biomedical Science, Faculty of Medicine, Universitas Indonesia
 
-Member of the Department of Clinical Microbiology, FMUI
+Member of the Department of Microbiology, FMUI
 
 Person in Charge of Serology Division, Laboratory services contributor, UKK PPM LMK FKUI
 

@@ -526,3 +526,18 @@ body main div.sourceCode pre.sourceCode code,body main pre.sourceCode code span{
   font-family:var(--academic-code)!important;
   line-height:1.6;
 }
+
+/* Ariyanto Lab gold, sampled from media/ibn_logo.png (#fcc44c).
+   Bright gold for accents on the dark bar and as fills; a darker gold for
+   text links so they stay readable on white (5.5:1 contrast). */
+:root{--gold:#fcc44c;--gold-ink:#8a6100;--sea:var(--gold-ink)}
+a:hover,.pub-content .pub-title a:hover{color:#5e4200}
+#quarto-header .nav-link:is(.active,:hover){color:var(--gold)}
+.kicker:before{background:var(--gold)}
+.areas svg{stroke:#c9962c}
+.actions a{border-color:var(--gold-ink)}
+.actions a:first-child,.actions a:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.actions a:first-child:hover{background:#e5ad2f;border-color:#e5ad2f}
+.ia .intro:before,.ia #work-with-me:before{background:linear-gradient(110deg,#fffdf7 38%,#fbecc4 70%)}
+.portrait:before{border-color:#e0b24a}
+.portrait:after{background:radial-gradient(#e8bf5c 1.4px,transparent 1.6px) 0 0/13px 13px}

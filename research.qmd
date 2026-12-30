@@ -20,9 +20,9 @@ Future applications of cellular therapy in infectious disease treatment
 
 ### CAR-NK Project
 
-Initial development of artificial antigen-presenting cells (aAPC) for Natural killer cell expansion, the acceleration of the first CAR-NK cells in Indonesia
-The project is a collaboration study with Prof. Alex Mc Lellan from the Department of Microbiology and Immunology at Otago University, New Zealand. I have gotten a small grant from DIPI to start the project in the Department of Microbiology, Faculty of Medicine, Universitas Indonesia. My supervisor from UI is dr. Rina la Distia Nora, Sp.M(K)., PhD & Fithriyah, PhD.
-**Grant Website:** [https://dipi.id/awarded-proposal-dipis-small-research-grant-2024/](https://dipi.id/awarded-proposal-dipis-small-research-grant-2024/). (ongoing)
+Initial development of artificial antigen-presenting cells (aAPC) for Natural killer cell expansion, the acceleration of the first CAR-NK cells in Indonesia.
+The project is a collaboration study with Prof. Alex Mc Lellan from the Department of Microbiology and Immunology at Otago University, New Zealand. I received a small grant from the Indonesian Science Fund (DIPI) to start the project in the Department of Microbiology, Faculty of Medicine, Universitas Indonesia. My supervisor from UI is dr. Rina la Distia Nora, Sp.M(K)., PhD & Fithriyah, PhD.
+**Grant Website:** [https://dipi.id/awarded-proposal-dipis-small-research-grant-2024/](https://dipi.id/awarded-proposal-dipis-small-research-grant-2024/). (ongoing since 2024)
 
 ### Immunology of HIV Patients
 
@@ -34,37 +34,37 @@ The collaborative research between Universitas Indonesia and Curtin University o
 
 ### Cytomegalovirus
 
-The CMV research has been done in HIV patients starting ART, followed by 5 years in the JakCCANDO Study.
+The CMV research has been done in HIV patients starting antiretroviral therapy (ART), followed by 5 years in the JakCCANDO Study.
 
-Currently working with Biomedical Science UI PhD student Isti Anindya to understand CMV's role in the cognitive development of Autism Spectrum Disorder (ASD) children (the principal investigator was Prof. Amin Subandrio). (ongoing)
+Currently working with Biomedical Science UI PhD student Isti Anindya to understand CMV's role in the cognitive development of children with autism spectrum disorder (ASD) (the principal investigator was Prof. Amin Subandrio). (ongoing)
 **Project website** [https://www.peduliasd.id/casdi/riset](https://www.peduliasd.id/casdi/riset)
 
-We have been investigating CMV IL10 and human IL10R SNPs with Curtin/UWA Researcher Shelley Waters. The research also part of the Master Research of Yudha Fariska (master Student of Biomedical Science) (ongoing)
+We have been investigating CMV IL10 and human IL10R single nucleotide polymorphisms (SNPs) with Curtin University and University of Western Australia (UWA) researcher Shelley Waters. The research is also part of the master's research of Yudha Fariska (master's student of Biomedical Science) (ongoing)
 
 ### Molecular Viability Assay of Mycobacterium leprae
 
-I am co-supervisor of Clara Imaniar (master Student of Biomedical Science). The main supervisor is Prof Yeva Rosana (Dept. Microbiology FMUI). Our main goal is to develop a molecular method to identify live M. leprae from clinical samples. (ongoing)
+I am co-supervisor of Clara Imaniar (master's student of Biomedical Science). The main supervisor is Prof. Yeva Rosana (Department of Microbiology, Faculty of Medicine, Universitas Indonesia). Our main goal is to develop a molecular method to identify live M. leprae from clinical samples. (ongoing)
 
-### Non Tuberculosis Mycobacterium Genomic
+### Nontuberculous Mycobacteria Genomics
 
-I am participating in the NTM Genomic project with Prof. Anis Karuniawati as PI from Dept. Microbiology FMUI in collaborating with Osaka University. I have work with nanopore sequencing and bioinformatic analysis. 
+I am participating in the nontuberculous mycobacteria (NTM) genomic project, led by Prof. Anis Karuniawati as principal investigator (PI) from the Department of Microbiology, Faculty of Medicine, Universitas Indonesia, in collaboration with Osaka University. I have worked with nanopore sequencing and bioinformatic analysis. 
 
 ### Clinical trial participation
-I am working with Integrated Laboratory Universitas Indonesia for immunology analysis of TB Vaccine candidates clinical Trial in Indonesia
+I am working with Integrated Laboratory Universitas Indonesia for immunology analysis in a clinical trial of tuberculosis (TB) vaccine candidates in Indonesia.
 
 ## Finished
 
-### COINCIDE Project (2024-2025)
+### COINCIDE Project (2024 to 2025)
 
-I am participating in the COINCIDE Project. Working under the Prof. Anis Karuniawati Project, I am collaborating with Soe You Naing - Utrecht University. The project involves microbiology specialist student dr.Lili. (end on April)
+I am participating in the COINCIDE Project. Working under the Prof. Anis Karuniawati Project, I am collaborating with Soe You Naing - Utrecht University. The project involves microbiology specialist student dr. Lili. The project ended in April 2025.
 
-### Vaccine Development (2021-2023)
+### Vaccine Development (2021 to 2023)
 
-I am working with a Master's student in biomedical science at the Faculty of Medicine (Raisha Muhayya), Universitas Indonesia. Her work is to develop recombinant SARS-CoV-2 vaccine construction. The vaccine design used a bioinformatic approach to predict the optimal epitope for T-cell response. (end)
+I am working with a Master's student in biomedical science at the Faculty of Medicine (Raisha Muhayya), Universitas Indonesia. Her work is to develop recombinant SARS-CoV-2 vaccine construction. The vaccine design used a bioinformatic approach to predict the optimal epitope for T-cell response.
 
-### Infectious Diseases Molecular Diagnostics Development (2021-2022)
+### Infectious Diseases Molecular Diagnostics Development (2021 to 2022)
 
-Work with a private company to validate qPCR kits (end)
+I worked with a private company to validate qPCR kits.
 
 ## Journal Reviewer
 I have participated in a peer review in :
@@ -83,7 +83,7 @@ Frontiers in Microbiology (Frontiers)
 
 Human Immunology (Elsevier)
 
-Aids Care (Elsevier)
+AIDS Care
 
 Frontiers in Immunology
 
@@ -91,6 +91,6 @@ Frontiers in Immunology
 
 
 ## Organisation
-Indonesia Microbiology Association (PERMI) - PERMI Jakarta Secretary 2024-2027 
+Indonesia Microbiology Association (PERMI) - PERMI Jakarta Secretary, 2024 to 2027 
 
 

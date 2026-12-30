@@ -1,5 +1,5 @@
 ---
-title: "Simple guide: application of AI for literature search in Bahasa"
+title: "Simple Guide: Using AI for Literature Search"
 format: html
 description: "Panduan Instalasi perplexica: alternatif versi open-source untuk perplexity"
 author:
@@ -8,7 +8,7 @@ author:
     orcid: 0000-0003-0576-0562
     affiliation: Department of Microbiology, Faculty of Medicine, Universitas Indonesia
 date: 06-23-2025
-categories: [Open source, Ollama, AI] # self-defined categories
+categories: [Open source, Ollama, AI, Indonesian] # self-defined categories
 citation: 
   url: https://ibnuariyanto.github.io/post/2025-06-23-Flow-Perplexica/ 
 image: title.png

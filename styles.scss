@@ -98,3 +98,10 @@ p {
     max-width: 320px;
   }
 }
+/* Keep menu items on one line (Lux theme uses wide uppercase links) */
+.navbar .nav-link {
+  white-space: nowrap;
+  padding-left: 0.55rem !important;
+  padding-right: 0.55rem !important;
+  letter-spacing: 0.05em;
+}

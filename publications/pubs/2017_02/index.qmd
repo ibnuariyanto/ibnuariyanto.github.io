@@ -1,5 +1,5 @@
 ---
-title: "Factors affecting affect cardiovascular health in Indonesian HIV patients beginning ART"
+title: "Factors affecting cardiovascular health in Indonesian HIV patients beginning ART"
 date: 2017-08-31
 author: ["Karim B", "Wijaya IP", "Rahmaniyah R", "Ariyanto I", "Waters S", "Estiasari R", "et al."]
 publication: "AIDS Res Ther, 14(1):52 (2017)"

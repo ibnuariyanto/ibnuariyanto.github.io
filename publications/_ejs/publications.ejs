@@ -16,7 +16,7 @@
 ### <% if (item.url_source) { %>[<%= item.title %>](<%= item.url_source %>){target="_blank"}<% } else { %><%= item.title %><% } %> {.pub-title}
 
 <% if (item.author) { %>
-<span class="pub-authors"><%= item.author %></span>
+<span class="pub-authors"><%= String(item.author).split(/,\s*/).map(a => /Ariyanto/.test(a) ? '**' + a + '**' : a).join(', ') %></span>
 <% } %>
 
 <% if (item.publication) { %>

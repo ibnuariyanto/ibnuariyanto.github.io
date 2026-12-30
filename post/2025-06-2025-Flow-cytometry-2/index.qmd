@@ -1,5 +1,5 @@
 ---
-title: "Flow cytometry analysis of NK cell in Bahasa"
+title: "Flow Cytometry Analysis of NK Cells"
 description: "Analisis Flow Cytometry Sel Natural Killer"
 author:
   - name: Ibnu Ariyanto
@@ -7,7 +7,7 @@ author:
     orcid: 0000-0003-0576-0562
     affiliation: Department of Microbiology, Faculty of Medicine, Universitas Indonesia
 date: 06-23-2025
-categories: [Flow Cytometry, FlowJo] # self-defined categories
+categories: [Flow cytometry, FlowJo, Indonesian] # self-defined categories
 citation: 
   url: https://ibnuariyanto.github.io/post/2025-06-23-Flow-cytometry-2/ 
 image: preview-image.png

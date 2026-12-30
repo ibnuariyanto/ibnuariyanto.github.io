@@ -7,7 +7,7 @@ author:
     orcid: 0000-0003-0576-0562
     affiliation: Department of Microbiology, Faculty of Medicine, Universitas Indonesia
 date: 06-16-2025
-categories: [Genomic, Bioinformatics, SARS-CoV-2] # self-defined categories
+categories: [Genomics, Bioinformatics, SARS-CoV-2, Indonesian] # self-defined categories
 citation: 
   url: https://ibnuariyanto.github.io/post/2025-06-14-Analisis-genom-sars-cov-2 
 image: preview-image.png

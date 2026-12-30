@@ -1,78 +1,39 @@
 ---
 title: "About"
-
-about: 
-  id: hero-heading
-  template: trestles
-  image: media/headshot.jpg
-  image-alt: "Portrait of Ibnu Ariyanto"
-  image-shape: round
-  image-width: 17em
-  links:
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/ibnuariyanto/
-    - icon: github
-      text: GitHub  
-      href: https://github.com/ibnuariyanto
-    - icon: orcid
-      text: ORCID
-      href: https://orcid.org/0000-0003-0576-0562
-    - icon: mortarboard
-      text: Google Scholar
-      href: https://scholar.google.com/citations?user=X_K_5ewAAAAJ
-    - icon: vial
-      text: Sinta
-      href: https://sinta.kemdikbud.go.id/authors/profile/6851566/?view=wos
-    - icon: envelope
-      text: ibnu.agus71@ui.ac.id
-      href: mailto:ibnu.agus71@ui.ac.id
-    - icon: envelope
-      text: ibnu.agus01@ui.ac.id
-      href: mailto:ibnu.agus01@ui.ac.id
+title-block-style: none
+toc: false
 ---
 
-::: {#hero-heading}
-Lecturer and researcher, Department of Microbiology, Faculty of Medicine, Universitas Indonesia
+```{=html}
+<div class="ia">
+<div class="intro" id="about">
+<div>
+<div class="kicker">Lecturer &amp; researcher</div>
+<h1>Ibnu Ariyanto</h1>
+<p class="affil">Department of Microbiology, Faculty of Medicine<br><strong>Universitas Indonesia</strong></p>
+<p class="summary">I study how T cells and natural killer cells respond to HIV and cytomegalovirus (CMV). My goal is to improve diagnostics and develop cell therapies for patients in Indonesia.</p>
+<div class="actions"><a href="research.html">Explore research <span>→</span></a><a href="publications/index.html">Publications</a></div>
+<nav aria-label="Academic profiles"><a href="https://scholar.google.com/citations?user=X_K_5ewAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0003-0576-0562">ORCID</a><a href="https://sinta.kemdikbud.go.id/authors/profile/6851566/?view=wos">SINTA</a><a href="https://www.linkedin.com/in/ibnuariyanto/">LinkedIn</a><a href="https://github.com/ibnuariyanto">GitHub</a></nav>
+</div>
+<div class="portrait"><img src="media/headshot.jpg" alt="Ibnu Ariyanto in his office" fetchpriority="high"></div>
+</div>
+<section id="research-focus">
+<h2>Research focus</h2>
+<div class="areas">
+<div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M14 27C8 13 27 8 30 18Q31 22 35 25C41 37 19 42 14 27Z"/><circle cx="20" cy="22" r="3"/><path d="M33 13l1 1M10 30l1 1M26 30l1 1"/></svg>
+<h3>Cellular immunity</h3><p>How does persistent CMV infection affect immune ageing in people living with HIV?</p></div>
+<div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 31C22 47 47 22 31 6M17 42C1 26 26 1 42 17M13 26l9 9M19 20l9 9M26 13l9 9M14 34l1 1M33 13l2 2"/></svg>
+<h3>Genomics &amp; diagnostics</h3><p>I work on serology, qPCR and genomic assays for tuberculosis, nontuberculous mycobacterial infections and leprosy.</p></div>
+<div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 40V26L5 11L11 5L24 18L37 5L43 11L28 26V40ZM12 18L6 24M36 18L42 24M20 33H28"/></svg>
+<h3>Cell therapy</h3><p>In collaboration with the University of Otago, I study ways to expand natural killer cells for CAR-NK therapy.</p></div>
+</div></section>
+<section id="recent-highlights"><h2>Selected publications</h2>
+<a class="paper" href="https://www.mdpi.com/2227-9059/13/2/338"><small>Biomedicines · 2025</small>Cytomegalovirus-reactive IgG correlates with increased IL-6 and IL-1β levels, affecting eating behaviours and tactile sensitivity in children with autism</a>
+<a class="paper" href="https://www.liebertpub.com/doi/10.1089/vim.2024.0075"><small>Viral Immunology · 2025</small>Levels of cytomegalovirus-reactive antibody and γδ T cell phenotypes align with vascular changes in people living with HIV</a>
+<a href="publications/index.html">All publications →</a></section>
+<section class="bio"><div id="current-roles"><h2>Academic roles</h2><p id="laboratory">I have taught in the Master Program in Biomedical Science at Universitas Indonesia since March 2023. I have led the Serology Division at UKK PPM LMK FKUI since January 2025. I also oversee clinical validation services and contribute to genomic research in the Molecular and Virology Divisions.</p><p>I serve as secretary of the Jakarta branch of the Indonesia Microbiology Association (PERMI) (2024–2027). In 2024, I received a <a href="https://dipi.id/awarded-proposal-dipis-small-research-grant-2024/">Small Research Grant</a> from the Indonesian Science Fund (DIPI) for the CAR-NK project.</p></div>
+<div id="education"><h2>Education</h2><p><strong>Doctor of Biomedical Science</strong><br>Universitas Indonesia</p><p><strong>Master of Biomedical Science</strong><br>Universitas Indonesia</p><p><strong>Bachelor’s degree</strong><br>Universitas Gadjah Mada</p></div></section>
+<section id="work-with-me"><h2>Work with me</h2><p>I supervise undergraduate, master’s and doctoral students. I welcome enquiries about research in infectious immunology, flow cytometry and diagnostic development.</p><nav aria-label="Contact"><a href="mailto:ibnu.agus71@ui.ac.id">ibnu.agus71@ui.ac.id</a><a href="mailto:ibnu.agus01@ui.ac.id">ibnu.agus01@ui.ac.id</a><a href="contact.html">Contact details →</a></nav></section>
+</div>
 
-I study how the immune system controls chronic viral infections, especially how T cells and NK cells respond to HIV and cytomegalovirus (CMV). My goal is to turn that understanding into better diagnostics and cell-based therapies for patients in Indonesia. I also contribute to laboratory services, serology, molecular diagnostics, virology and genomic research at the Faculty of Medicine.
-
-### Research focus
-
-- **Cellular immunity in HIV and CMV:** how persistent CMV shapes immune ageing and outcomes in people living with HIV.
-- **Diagnostics:** serology, qPCR and genomic assays for infections such as tuberculosis (TB), nontuberculous mycobacteria and leprosy.
-- **Cell therapy:** developing CAR-NK cells, among the first efforts of this kind in Indonesia.
-
-### Recent highlights
-
-- **2025** New paper in *Biomedicines*: [Cytomegalovirus-reactive IgG correlates with increased IL-6 and IL-1β levels, affecting eating behaviours and tactile sensitivity in children with autism](https://www.mdpi.com/2227-9059/13/2/338){target="_blank"}
-- **2025** New paper in *Viral Immunology*: [Levels of Cytomegalovirus-reactive antibody and γδ T cell phenotypes align with vascular changes in people living with HIV](https://www.liebertpub.com/doi/10.1089/vim.2024.0075){target="_blank"}
-- **2024** Awarded a [Small Research Grant](https://dipi.id/awarded-proposal-dipis-small-research-grant-2024/){target="_blank"} from the Indonesian Science Fund (DIPI) for the CAR-NK project, with the University of Otago
-- **2024 to 2027** Secretary, Jakarta branch of the Indonesia Microbiology Association (PERMI)
-
-### Work with me
-
-I supervise undergraduate, master's and doctoral students, and I welcome students and collaborators interested in infectious immunology, flow cytometry and diagnostic development. You can reach me through the [Contact](contact.qmd) page.
-
-<!-- TODO: add a CV link once a PDF is in media/, e.g. [CV (PDF)](media/cv.pdf) -->
-
-## Education
-
-Doctor of Biomedical Science, Universitas Indonesia
-
-Master of Biomedical Science, Universitas Indonesia
-
-Bachelor’s Degree, Universitas Gadjah Mada
-
-## Current Roles
-Lecturer and researcher, Master Program of Biomedical Science, Faculty of Medicine, Universitas Indonesia (since March 2023)
-
-Member of the Department of Microbiology, Faculty of Medicine, Universitas Indonesia (FMUI)
-
-Person in Charge of Serology Division (since January 2025), Laboratory services contributor, UKK PPM LMK FKUI
-
-Person in Charge of Clinical Validation Services, UKK PPM LMK FKUI
-
-Contributor to genomic research and services in Molecular and Virology Divisions, UKK PPM LMK FKUI
-
-:::
+```
